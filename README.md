@@ -92,7 +92,7 @@
 | 📸 Instagram `@boss_dinner` | https://www.instagram.com/boss_dinner/ | v1.0 소식 카드뉴스 · 릴스 |
 | 🧵 Threads `@boss_dinner` | https://www.threads.net/@boss_dinner | 제작기 장문 글 · 업데이트 소식 |
 | 🐛 GitHub Issues | https://github.com/leeyong087-stack/boss-dinner/issues | 버그 제보 · 기능 건의 |
-| 💬 Discord | *(준비 중 — 서버가 열리면 이곳에 링크가 추가됩니다)* | 공지 · 버그 제보 · 유저 소통 |
+| 💬 Discord | https://discord.gg/TbdnNWeaD3 | 공지 · 버그 제보 · 유저 소통 |
 
 ---
 

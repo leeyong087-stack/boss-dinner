@@ -9,3 +9,6 @@ contact_links:
   - name: "📸 Instagram @boss_dinner"
     url: "https://www.instagram.com/boss_dinner/"
     about: "v1.0 소식 카드뉴스 · 릴스"
+  - name: "💬 Discord 공식 서버"
+    url: "https://discord.gg/TbdnNWeaD3"
+    about: "공지 · 패치노트 · 버그 제보 · 유저 소통"
