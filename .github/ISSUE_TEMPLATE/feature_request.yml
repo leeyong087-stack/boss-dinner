@@ -1,0 +1,33 @@
+name: "💡 기능 건의"
+description: "아쉬운 점, 아이디어, 있으면 좋겠는 콘텐츠를 들려주세요."
+title: "[건의] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        "이런 콘텐츠가 있으면 좋겠다" 한 줄도 큰 힘이 됩니다. 지금은 없는 기능일수록 환영해요!
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 어떤 점이 아쉬웠나요? / 어떤 기능을 제안하시나요?
+      description: 자유롭게 적어 주세요.
+      placeholder: "예: 요리 대결 라운드가 3개뿐이라 금방 끝나요. 주간 대회 같은 게 있으면 좋겠어요."
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: 게임 버전 (알고 있다면)
+      placeholder: "v1.0.1"
+    validations:
+      required: false
+
+  - type: textarea
+    id: more
+    attributes:
+      label: 더 하고 싶은 말 (선택)
+    validations:
+      required: false

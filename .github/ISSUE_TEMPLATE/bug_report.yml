@@ -1,0 +1,60 @@
+name: "🐛 버그 제보"
+description: "게임을 하다가 발견한 문제를 알려 주세요. 스크린샷 한 장이면 충분합니다."
+title: "[버그] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        버그 제보 감사합니다! 아래 항목을 채워 주시면 빠르게 확인할 수 있어요.
+        스크린샷이나 영상은 **어떤 일이 생겼나요?** 칸에 드래그해서 붙여 주세요.
+
+  - type: input
+    id: version
+    attributes:
+      label: 게임 버전
+      description: 타이틀 화면 아래에 표시되는 버전입니다. (예: 12 ISLANDS · v1.0)
+      placeholder: "v1.0.1"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: 기기 · 브라우저
+      placeholder: "예: iPhone / Safari, 갤럭시 / 크롬, PC / 크롬"
+    validations:
+      required: true
+
+  - type: input
+    id: where
+    attributes:
+      label: 현재 섬 · 레벨 (알고 있다면)
+      placeholder: "예: 3지역 단풍 숲 · Lv.12"
+    validations:
+      required: false
+
+  - type: textarea
+    id: what
+    attributes:
+      label: 어떤 일이 생겼나요?
+      description: 보이는 그대로 적어 주세요.
+      placeholder: "예: 3지역에서 가방 버튼이 안 눌리고, 귀환 버튼을 누르면 마을에 온 뒤 움직이지 않아요."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 재현 순서
+      placeholder: "1. \n2. \n3. "
+    validations:
+      required: false
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 기대했던 동작
+      placeholder: "예: 가방 버튼을 누르면 가방 창이 열려야 해요."
+    validations:
+      required: false
