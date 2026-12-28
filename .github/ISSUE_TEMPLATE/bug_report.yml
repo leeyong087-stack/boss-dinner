@@ -13,7 +13,7 @@ body:
     id: version
     attributes:
       label: 게임 버전
-      description: 타이틀 화면 아래에 표시되는 버전입니다. (예: 12 ISLANDS · v1.0)
+      description: "타이틀 화면 아래에 표시되는 버전입니다. (예: 12 ISLANDS · v1.0)"
       placeholder: "v1.0.1"
     validations:
       required: true
