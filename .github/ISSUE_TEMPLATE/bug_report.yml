@@ -13,8 +13,8 @@ body:
     id: version
     attributes:
       label: 게임 버전
-      description: "타이틀 화면 아래에 표시되는 버전입니다. (예: 12 ISLANDS · v1.0)"
-      placeholder: "v1.0.1"
+      description: "피클 스토어판 버전(예: v55.8) 또는 웹판 버전(예: v1.3.1)입니다."
+      placeholder: "v55.8"
     validations:
       required: true
 
